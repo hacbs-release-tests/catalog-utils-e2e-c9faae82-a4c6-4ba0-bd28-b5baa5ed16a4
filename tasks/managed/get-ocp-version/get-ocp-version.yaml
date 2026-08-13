@@ -111,7 +111,7 @@ spec:
         - name: orasOptions
           value: $(params.orasOptions)
     - name: get-ocp-version
-      image: quay.io/konflux-ci/release-service-utils@sha256:5546fa78d3c88d7b6a2e8cff8902f7757f00541d0bbaf113b9f293133894afa3
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:18f9a5b9df78918b4566e54f98b35e2cfa3c93726f4c340392ae5ad2360ccd25
       computeResources:
         limits:
           memory: 512Mi
